@@ -1,0 +1,12 @@
+# Secrets
+.env
+*.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.cache/
+
+# macOS
+.DS_Store
